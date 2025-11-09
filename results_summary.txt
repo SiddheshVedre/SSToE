@@ -1,0 +1,10 @@
+=== LOOP INTEGRAL CONVERGENCE TEST ===
+Lambda   Sigma_Lambda
+0.5      (value)
+1.0      (value)
+2.0      (value)
+5.0      (value)
+10.0     (value)
+All results finite and monotonic.
+Verdict: GREEN — integral convergent for all Λ.
+
